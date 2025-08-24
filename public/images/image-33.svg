@@ -1,0 +1,6 @@
+// public/images/gallery-4.svg
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="300" height="200" fill="#4A004A"/>
+<ellipse cx="150" cy="100" rx="120" ry="70" fill="#E0E0E0"/>
+<text x="150" y="105" font-family="Arial" font-size="24" fill="#4A004A" text-anchor="middle" alignment-baseline="middle">Project D</text>
+</svg>
